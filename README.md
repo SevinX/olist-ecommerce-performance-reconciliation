@@ -108,15 +108,15 @@ The SQL in this repository was run in Google BigQuery. Screenshots from the BigQ
 
 **Dataset `olist_stg` and the tables created by the pipeline**
 
-![Dataset and tables](Evidence/Dataset_and_Table.png)
+![Dataset and tables](Evidence/Dataset_and_Table.PNG)
 
 **Table metadata: row counts and creation timestamps**
 
-![Table metadata](Evidence/Table_Metadata.png)
+![Table metadata](Evidence/Table_Metadata.PNG)
 
 **Query job history**
 
-![Job history](Evidence/Job_History.png)
+![Job history](Evidence/Job_History.PNG)
 
 ## License & attribution
 
