@@ -2,7 +2,7 @@
 
 End-to-end analytics project: raw e-commerce data → BigQuery transformation → Looker Studio dashboard.
 
-![Dashboard preview](Dashboard/Preview.png)
+![Dashboard preview](Dashboard/Preview.PNG)
 
 📄 [Full dashboard (PDF)](Dashboard/Olist_E-Commerce_Performance_Dashboard.pdf) · 🔗 [Live dashboard](https://datastudio.google.com/reporting/8f4a3db0-b74b-4f91-a51a-e6d97a5619c4)
 
