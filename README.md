@@ -102,6 +102,21 @@ KPI comparison is Jan–Aug 2018 vs Jan–Aug 2017.
 └── Data/
     └── README.md
 ```
+## Evidence of execution
+
+The SQL in this repository was run in Google BigQuery. Screenshots from the BigQuery console:
+
+**Dataset `olist_stg` and the tables created by the pipeline**
+
+![Dataset and tables](Evidence/Dataset_and_Table.png)
+
+**Table metadata: row counts and creation timestamps**
+
+![Table metadata](Evidence/Table_Metadata.png)
+
+**Query job history**
+
+![Job history](Evidence/Job_History.png)
 
 ## License & attribution
 
